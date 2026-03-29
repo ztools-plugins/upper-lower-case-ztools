@@ -1,0 +1,36 @@
+{
+    "name": "大小写转换",
+    "description": "大小写转换",
+    "version": "26.1.22",
+    "preload": "index.js",
+    "logo": "logo.png",
+    "features": [
+        {
+            "code": "to-lowercase-help",
+            "explain": "转小写-帮助",
+            "cmds": [
+                "转小写-帮助"
+            ]
+        },
+        {
+            "code": "to-lowercase",
+            "explain": "转换为小写并复制到剪切板",
+            "cmds": [
+                {
+                    "type": "over",
+                    "label": "转小写"
+                }
+            ]
+        },
+        {
+            "code": "to-uppercase",
+            "explain": "转换为大写并复制到剪切板",
+            "cmds": [
+                {
+                    "type": "over",
+                    "label": "转大写"
+                }
+            ]
+        }
+    ]
+}
